@@ -1,0 +1,167 @@
+@font-face{
+  font-family: "Young";
+  src: url('assets/fonts/young-serif/YoungSerif-Regular.ttf');
+
+}
+@font-face{
+  font-family: 'Outfit';
+  src: url('assets/fonts/outfit/Outfit-VariableFont_wght.ttf');
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  flex-direction: column;
+}
+
+html{
+  /* background-color: #f3e5d8; */
+  background-color: white;
+}
+
+body{
+  display: flex;
+  flex-direction: column;
+  font-family: 'Outfit';
+  gap: 30px;
+}
+
+.line{
+  background-color: #e4ded8ff;
+  align-self: center;
+  height: 1px;
+  width: 90%;
+}
+
+ul{
+  text-align: left;
+  display: flex;
+  gap: 10px;
+  padding-left: 5%;
+}
+
+li{
+  padding-left: 20px;
+}
+
+p, li{
+  color: #5f574eff;
+}
+
+span{
+  font-weight: 700;
+  color: #5e5658;
+}
+
+.title{
+  font-family: 'Young';
+  color: #854632;
+  font-weight: 400;
+}
+
+.main-title{
+  font-family: 'Young';
+  font-weight: 400;
+}
+
+.recipe, .ingredients, .instructions, .nutrition{
+  display: flex;
+  padding: 0 5%;
+  gap: 20px;
+}
+
+.recipe{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+  .recipe-prep{
+    background-color: #fff5fa;
+
+    h3{
+      color: #7b284fff;
+    }
+  }
+
+  .recipe-prep{
+    display: flex;
+    padding: 25px;
+    border-radius: 15px;
+    gap: 15px;
+  }
+
+}
+
+.instructions{
+
+  ul{
+    list-style: numbers;
+  }
+  li::marker{
+    font-weight: 700;
+    color: #7b284fff;
+  }
+}
+
+.nutrition{
+  ul{
+    display: flex;
+    list-style: none;
+    padding: 0;
+  }
+  .nutrition-stats{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px solid #e4ded8ff;
+    padding: 10px 10%;
+
+    p, span{
+      width: 50%;
+    }
+
+    span{
+      color: #854632;
+    }
+
+  }
+  .nutrition-stats:last-child{
+    border: none;
+    margin-bottom: 30px;
+  }
+}
+
+.attribution{
+  font-size: 12px;
+  text-align: center;
+  color: #5f574eff;
+
+  a{
+    color: #854632ff;
+    text-decoration: none;
+    font-weight: 700;
+  }
+}
+
+@media (width > 425px){
+  html{
+    display: flex;
+    background: #f3e5d8;
+    align-items: center;
+  }
+
+  body{
+    background: white;
+    max-width: 736px;
+    margin: 123px 0;
+    border-radius: 25px;
+  }
+
+  .recipe-img{
+    width: 89%;
+    margin: 40px;
+    margin-bottom: 0;
+    border-radius: 15px;
+  }
+}
